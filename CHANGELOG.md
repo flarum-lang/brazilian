@@ -2,6 +2,17 @@ CHANGELOG
 =========
 
 
+2.0.7 (XXXX-XX-XX)
+------------------
+
+**General changes**:
+
+* Updated validation translations (2 added).
+
+
+All changes: [2.0.6...2.0.7](https://github.com/flarum-lang/brazilian/compare/2.0.6...2.0.7).
+
+
 2.0.6 (2026-11-23)
 ------------------
 
